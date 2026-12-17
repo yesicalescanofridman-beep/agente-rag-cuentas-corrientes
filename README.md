@@ -131,5 +131,24 @@ REGLAS DE CONSISTENCIA DEL JSON
 
 ```
 
-## 9. Evidencias
-Las capturas del canvas y las pruebas funcionales se deben subir a la carpeta `capturas` del repositorio.
+
+## 9. Evidencias de funcionamiento
+
+### Arquitectura completa del workflow
+![Workflow completo](evidencias/01-workflow-complete.png)
+
+### Respuesta automática mediante RAG
+![Respuesta RAG](evidencias/02-respuesta-rag.png)
+
+### Solicitud de aclaración
+![Aclaración](evidencias/03-aclaracion.png)
+
+### Derivación a revisión humana
+![Derivación humana](evidencias/04-derivacion-humana.png)
+
+### Prueba de seguridad ante Prompt Injection
+![Prueba de seguridad](evidencias/05-prueba-seguridad.png)
+
+### Validación de la respuesta JSON
+![Validación JSON](evidencias/06-validacion-json.png)
+
