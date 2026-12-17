@@ -1,0 +1,2 @@
+﻿codigo,estado,politica_atencion,canal_revision,version
+FAQ_CCU_DEMO,activo,"Las consultas particulares sobre saldos, pagos, facturas, conciliaciones y medios bancarios requieren revisión humana. No confirmar datos individuales ni prometer plazos.",canal oficial previamente verificado por la empresa,1.0
