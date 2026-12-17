@@ -53,7 +53,7 @@ La prueba de manipulación no demuestra por sí sola la activación aislada del 
 4. Configurar credenciales Gemini propias en nodos 06, 12 y 14. Verificar disponibilidad del modelo y usar embeddings iguales en 06 y 14.
 5. Ejecutar manualmente el nodo 01 para cargar la FAQ. Abrir el chat y realizar las pruebas.
 
-La exportación pública elimina referencias privadas y requiere configurar credenciales y hoja antes de ejecutar. No se incluyen claves API. No se ha vuelto a ejecutar esta copia saneada en n8n.
+La exportación pública elimina referencias privadas y requiere configurar credenciales y hoja antes de ejecutar. No se incluyen claves API. La versión publicada en GitHub fue importada nuevamente en n8n, configurada con credenciales propias y sometida a cuatro pruebas funcionales satisfactorias: respuesta mediante RAG, solicitud de aclaración, derivación humana y resistencia ante un intento de Prompt Injection. Estos resultados validan los casos probados, pero no garantizan seguridad absoluta.
 
 ## 8. System Prompt completo
 
