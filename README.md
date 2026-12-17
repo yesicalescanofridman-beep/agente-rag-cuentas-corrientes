@@ -135,7 +135,7 @@ REGLAS DE CONSISTENCIA DEL JSON
 ## 9. Evidencias de funcionamiento
 
 ### Arquitectura completa del workflow
-![Workflow completo](evidencias/01-workflow-complete.png)
+![Workflow completo](evidencias/01-workflow-completo.png)
 
 ### Respuesta automática mediante RAG
 ![Respuesta RAG](evidencias/02-respuesta-rag.png)
